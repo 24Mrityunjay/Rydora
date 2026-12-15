@@ -4,5 +4,12 @@ node_modules
 **/.env
 dist
 build
-Rydora Syllabus
-Doc1
+
+# Word documents
+*.doc
+*.docx
+
+# Excel files
+*.xls
+*.xlsx
+*.xlsm
