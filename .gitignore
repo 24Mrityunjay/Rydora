@@ -13,3 +13,12 @@ build
 *.xls
 *.xlsx
 *.xlsm
+
+# Ignore Word files everywhere
+**/*.doc
+**/*.docx
+
+# Ignore Excel files everywhere
+**/*.xls
+**/*.xlsx
+**/*.xlsm
